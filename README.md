@@ -1,36 +1,183 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚗 AutoParts Mobile - Премиум магазин автозапчастей
 
-## Getting Started
+Современный мобильный одностраничный сайт для продажи автозапчастей с premium дизайном.
 
-First, run the development server:
+## ✨ Особенности
+
+- 📱 **Mobile-First Design** - оптимизирован исключительно для мобильных устройств
+- 🎨 **Premium UI/UX** - современный glassmorphism дизайн
+- 🌙 **Темная тема** - элегантная темная цветовая схема
+- ⚡ **Плавные анимации** - Framer Motion для smooth transitions
+- 🎯 **Touch-Friendly** - большие элементы для удобного взаимодействия
+- 💎 **Luxury Ecommerce** - дорогой внешний вид премиум-продукта
+
+## 🛠 Технологии
+
+- **React 18** - современная библиотека для UI
+- **Next.js 15** - React фреймворк с App Router
+- **TypeScript** - типизация для надежности кода
+- **Tailwind CSS** - utility-first CSS фреймворк
+- **Framer Motion** - библиотека для анимаций
+- **Lucide React** - современные иконки
+
+## 📦 Установка
 
 ```bash
+# Установка зависимостей
+npm install
+
+# Запуск dev сервера
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Сборка для production
+npm run build
+
+# Запуск production сервера
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎯 Основные секции
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Hero Banner** - главный баннер с поиском
+2. **Categories** - категории автозапчастей
+3. **Car Search** - поиск по марке автомобиля
+4. **Brands** - популярные бренды
+5. **Filter Bar** - фильтрация товаров
+6. **Product Grid** - сетка товаров с карточками
+7. **Bottom Navigation** - нижняя навигация
+8. **Footer** - подвал с контактами
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎨 Компоненты
 
-## Learn More
+### Hero
 
-To learn more about Next.js, take a look at the following resources:
+Главный баннер с градиентным заголовком, поиском и быстрыми категориями.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### ProductCard
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Карточка товара с:
 
-## Deploy on Vercel
+- Изображением товара
+- Рейтингом и отзывами
+- Ценой (старая/новая)
+- Статусом наличия
+- Кнопками избранного и корзины
+- Бейджами (ХИТ, -20%, ТОП)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Categories
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Сетка категорий 4x2 с иконками и счетчиками товаров.
+
+### CarSearch
+
+Список популярных марок автомобилей для быстрого поиска.
+
+### FilterBar
+
+Sticky фильтр-бар с категориями фильтрации.
+
+### BottomNav
+
+Фиксированная нижняя навигация с 5 разделами и бейджами.
+
+### Дополнительные компоненты
+
+- **SkeletonLoader** - скелетоны для загрузки
+- **Toast** - уведомления
+- **EmptyState** - пустые состояния
+
+## 🎨 Дизайн система
+
+### Цвета
+
+- **Background**: `#0a0a0a` (темный)
+- **Primary**: `#f5c211` (золотой)
+- **Secondary**: `#1a1a1a` (темно-серый)
+- **Accent**: `#2a2a2a` (серый)
+
+### Glassmorphism
+
+```css
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+```
+
+### Touch Targets
+
+Минимальный размер: 44x44px для удобного нажатия.
+
+## 📱 Оптимизация для мобильных
+
+- Viewport настроен на mobile-first
+- Отключен zoom (user-scalable=no)
+- Smooth scrolling
+- Touch-friendly элементы (min 44px)
+- Swipe-friendly горизонтальные списки
+- Sticky навигация
+- Safe area для iPhone
+
+## 🚀 Функционал
+
+- ✅ Поиск запчастей
+- ✅ Поиск по марке автомобиля
+- ✅ Фильтрация товаров
+- ✅ Избранное с счетчиком
+- ✅ Корзина с счетчиком
+- ✅ Карточки товаров
+- ✅ Категории
+- ✅ Бренды
+- ✅ Рейтинги и отзывы
+- ✅ Статусы наличия
+- ✅ Анимации и transitions
+
+## 📝 Структура проекта
+
+```
+autoparts-mobile/
+├── app/
+│   ├── layout.tsx          # Root layout
+│   ├── page.tsx            # Главная страница
+│   └── globals.css         # Глобальные стили
+├── components/
+│   ├── Hero.tsx            # Hero секция
+│   ├── Categories.tsx      # Категории
+│   ├── CarSearch.tsx       # Поиск по марке
+│   ├── Brands.tsx          # Бренды
+│   ├── FilterBar.tsx       # Фильтры
+│   ├── ProductCard.tsx     # Карточка товара
+│   ├── ProductGrid.tsx     # Сетка товаров
+│   ├── BottomNav.tsx       # Нижняя навигация
+│   ├── Footer.tsx          # Подвал
+│   ├── SkeletonLoader.tsx  # Скелетоны
+│   ├── Toast.tsx           # Уведомления
+│   └── EmptyState.tsx      # Пустые состояния
+├── lib/
+│   └── utils.ts            # Утилиты
+└── tailwind.config.ts      # Tailwind конфиг
+```
+
+## 🎯 Следующие шаги
+
+Для расширения функционала можно добавить:
+
+1. **Детальная страница товара** - полная информация о товаре
+2. **Корзина** - управление товарами в корзине
+3. **Избранное** - список избранных товаров
+4. **Профиль** - личный кабинет пользователя
+5. **Фильтры** - расширенная фильтрация
+6. **Сортировка** - различные варианты сортировки
+7. **API интеграция** - подключение к backend
+8. **Авторизация** - вход и регистрация
+9. **Оформление заказа** - checkout flow
+10. **История заказов** - список заказов пользователя
+
+## 📄 Лицензия
+
+MIT
+
+## 👨‍💻 Автор
+
+Создано с ❤️ для современного мобильного e-commerce
