@@ -95,7 +95,7 @@ const products = [
     name: "Воздушный фильтр Mann Premium",
     price: 650,
     image:
-      "https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=400&q=80",
+      "https://mobiland.auto/upload/iblock/d7d/ayfktzbrf755cn8z8x15ix9y6jkza3z1/801001330.jpg",
     rating: 4.5,
     reviews: 45,
   },
