@@ -2,19 +2,19 @@
 
 import { motion } from "framer-motion";
 import { Home, Search, ShoppingCart, Heart, User } from "lucide-react";
-import { useState } from "react";
 import { cn } from "@/lib/utils";
+import { useApp } from "@/contexts/AppContext";
 
 const navItems = [
   { id: "home", label: "Главная", icon: Home },
   { id: "search", label: "Поиск", icon: Search },
-  { id: "cart", label: "Корзина", icon: ShoppingCart, badge: 3 },
-  { id: "favorites", label: "Избранное", icon: Heart, badge: 7 },
+  { id: "cart", label: "Корзина", icon: ShoppingCart },
+  { id: "favorites", label: "Избранное", icon: Heart },
   { id: "profile", label: "Профиль", icon: User },
 ];
 
 export default function BottomNav() {
-  const [activeTab, setActiveTab] = useState("home");
+  const { activeScreen, setActiveScreen, cartCount, favorites } = useApp();
 
   return (
     <motion.nav
@@ -25,13 +25,18 @@ export default function BottomNav() {
       <div className="flex items-center justify-around px-2 py-2">
         {navItems.map((item) => {
           const Icon = item.icon;
-          const isActive = activeTab === item.id;
+          const isActive = activeScreen === item.id;
+
+          // Dynamic badges
+          let badge = 0;
+          if (item.id === "cart") badge = cartCount;
+          if (item.id === "favorites") badge = favorites.length;
 
           return (
             <motion.button
               key={item.id}
               whileTap={{ scale: 0.9 }}
-              onClick={() => setActiveTab(item.id)}
+              onClick={() => setActiveScreen(item.id)}
               className={cn(
                 "flex flex-col items-center gap-1 px-4 py-2 rounded-xl transition-all relative touch-target",
                 isActive && "bg-primary/10",
@@ -44,10 +49,14 @@ export default function BottomNav() {
                     isActive ? "text-primary" : "text-muted-foreground",
                   )}
                 />
-                {item.badge && (
-                  <span className="absolute -top-1 -right-1 w-4 h-4 bg-primary text-primary-foreground text-[10px] font-bold rounded-full flex items-center justify-center">
-                    {item.badge}
-                  </span>
+                {badge > 0 && (
+                  <motion.span
+                    initial={{ scale: 0 }}
+                    animate={{ scale: 1 }}
+                    className="absolute -top-1 -right-1 min-w-[16px] h-4 px-1 bg-primary text-primary-foreground text-[10px] font-bold rounded-full flex items-center justify-center"
+                  >
+                    {badge > 99 ? "99+" : badge}
+                  </motion.span>
                 )}
               </div>
               <span

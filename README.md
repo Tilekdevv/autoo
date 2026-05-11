@@ -49,6 +49,53 @@ npm start
 
 ## 🎨 Компоненты
 
+### 🆕 Premium Banner Slider
+
+Современный carousel slider с реалистичными automotive изображениями:
+
+- 🖼️ Высококачественные realistic фотографии
+- 🎬 Cinematic atmosphere
+- 👆 Swipe support для мобильных
+- ⚡ Auto-play (3 сек)
+- 🔄 Infinite loop
+- 📍 Pagination dots
+- 🌊 Smooth spring animations
+- 💎 Glassmorphism overlay
+
+**Демо:** `/slider-demo`  
+**Документация:** [SLIDER.md](./SLIDER.md)
+
+### 🆕 Premium Mobile Header
+
+Современный sticky header с glassmorphism эффектами:
+
+- ✨ Анимированный automotive логотип
+- 🔍 Кнопка поиска
+- 🎛️ Кнопка фильтров
+- 📋 Выдвижное боковое меню
+- 🌊 Плавные анимации
+- 📱 Touch-friendly кнопки (44x44px)
+
+**Документация:** [HEADER.md](./HEADER.md)
+
+### 🆕 Premium Promo Banners
+
+Три типа баннеров для акций:
+
+1. **HeroPromoBanner** - большой hero баннер (280px)
+2. **CompactPromoBanners** - компактные баннеры в сетке 3x1
+3. **PromoBanners** - полноразмерные баннеры с деталями
+
+**Особенности:**
+
+- 🎨 Premium градиенты
+- ✨ Glassmorphism эффекты
+- 🔥 Hover анимации
+- 💎 Luxury дизайн
+
+**Демо:** `/banners-demo`  
+**Документация:** [BANNERS.md](./BANNERS.md)
+
 ### Hero
 
 Главный баннер с градиентным заголовком, поиском и быстрыми категориями.
@@ -140,8 +187,12 @@ autoparts-mobile/
 ├── app/
 │   ├── layout.tsx          # Root layout
 │   ├── page.tsx            # Главная страница
+│   ├── banners-demo/       # 🆕 Демо баннеров
+│   │   └── page.tsx
 │   └── globals.css         # Глобальные стили
 ├── components/
+│   ├── Header.tsx          # 🆕 Premium mobile header
+│   ├── PromoBanners.tsx    # 🆕 Premium баннеры
 │   ├── Hero.tsx            # Hero секция
 │   ├── Categories.tsx      # Категории
 │   ├── CarSearch.tsx       # Поиск по марке
@@ -156,6 +207,9 @@ autoparts-mobile/
 │   └── EmptyState.tsx      # Пустые состояния
 ├── lib/
 │   └── utils.ts            # Утилиты
+├── HEADER.md               # 🆕 Документация header
+├── BANNERS.md              # 🆕 Документация баннеров
+├── PREMIUM_COMPONENTS.md   # 🆕 Обзор premium компонентов
 └── tailwind.config.ts      # Tailwind конфиг
 ```
 
