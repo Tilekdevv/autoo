@@ -393,7 +393,7 @@ export default function ProductDetailPage() {
                     <span className="text-5xl font-black bg-gradient-to-r from-primary via-yellow-400 to-primary bg-clip-text text-transparent">
                       {product.price.toLocaleString()}
                     </span>
-                    <span className="text-2xl font-bold text-white/80">₽</span>
+                    <span className="text-2xl font-bold text-white/80">с</span>
                   </div>
                   {product.discount && (
                     <p className="text-sm text-green-500 font-bold">
@@ -402,7 +402,7 @@ export default function ProductDetailPage() {
                         (product.price * product.discount) /
                           (100 - product.discount),
                       ).toLocaleString()}{" "}
-                      ₽
+                      с
                     </p>
                   )}
                 </div>
@@ -563,7 +563,7 @@ export default function ProductDetailPage() {
                         </span>
                       </div>
                       <div className="text-lg font-black text-primary">
-                        {relatedProduct.price.toLocaleString()} ₽
+                        {relatedProduct.price.toLocaleString()} с
                       </div>
                     </div>
                   </div>

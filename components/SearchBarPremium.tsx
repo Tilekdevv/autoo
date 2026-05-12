@@ -241,7 +241,7 @@ export default function SearchBarPremium() {
                           </div>
                           <div className="text-right flex-shrink-0">
                             <p className="text-sm font-bold text-primary">
-                              {result.price.toLocaleString()} ₽
+                              {result.price.toLocaleString()} с
                             </p>
                             <p
                               className={cn(

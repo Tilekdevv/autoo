@@ -11,7 +11,7 @@ export default function CartScreen() {
     useApp();
 
   const formatPrice = (price: number) => {
-    return `${price} ₽`;
+    return `${price} с`;
   };
 
   return (

@@ -39,7 +39,7 @@ export default function PromoBanners() {
       id: 4,
       title: "Быстрая доставка",
       subtitle: "За 2 часа",
-      description: "Бесплатная доставка от 5000₽",
+      description: "Бесплатная доставка от 5000с",
       image: "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
       icon: Zap,
       badge: "2H",

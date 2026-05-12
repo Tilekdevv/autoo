@@ -350,7 +350,7 @@ export default function SimplePage() {
                   </div>
                   <div className="flex items-center justify-between">
                     <span className="text-lg font-black text-primary">
-                      {product.price} ₽
+                      {product.price} с
                     </span>
                     <motion.button
                       whileTap={{ scale: 0.9 }}
@@ -409,7 +409,7 @@ export default function SimplePage() {
                   </div>
                   <div className="flex items-center justify-between">
                     <span className="text-sm font-black text-primary">
-                      {product.price} ₽
+                      {product.price} с
                     </span>
                     <motion.button
                       whileTap={{ scale: 0.9 }}
@@ -471,7 +471,7 @@ export default function SimplePage() {
                   </div>
                   <div className="flex items-center justify-between">
                     <span className="text-lg font-black text-primary">
-                      {product.price} ₽
+                      {product.price} с
                     </span>
                     <motion.button
                       whileTap={{ scale: 0.9 }}

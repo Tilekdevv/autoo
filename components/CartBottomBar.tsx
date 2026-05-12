@@ -62,7 +62,7 @@ export default function CartBottomBar() {
                 animate={{ opacity: 1, x: 0 }}
                 className="font-black"
               >
-                • {cartTotal.toLocaleString()} ₽
+                • {cartTotal.toLocaleString()} с
               </motion.span>
             )}
           </div>

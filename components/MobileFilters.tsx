@@ -506,7 +506,7 @@ function PriceRangeSlider({
   onChange: (value: PriceRange) => void;
 }) {
   const formatPrice = (price: number) => {
-    return new Intl.NumberFormat("ru-RU").format(price) + " ₽";
+    return new Intl.NumberFormat("ru-RU").format(price) + " с";
   };
 
   return (

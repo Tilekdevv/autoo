@@ -162,7 +162,7 @@ export default function FloatingCartButton() {
                   animate={{ scale: 1 }}
                   className="text-sm font-black bg-gradient-to-r from-primary via-yellow-400 to-primary bg-clip-text text-transparent"
                 >
-                  {cartTotal.toLocaleString()} ₽
+                  {cartTotal.toLocaleString()} с
                 </motion.span>
               </div>
 

@@ -7,7 +7,7 @@ const products = [
   {
     id: "1",
     name: "Тормозные колодки Brembo Premium",
-    price: 4500,
+    price: 3900,
     image:
       "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&q=80",
     brand: "Brembo",
@@ -20,7 +20,7 @@ const products = [
   {
     id: "2",
     name: "Масляный фильтр Bosch Original",
-    price: 890,
+    price: 750,
     image:
       "https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=400&q=80",
     brand: "Bosch",
@@ -32,7 +32,7 @@ const products = [
   {
     id: "3",
     name: "Свечи зажигания NGK Platinum",
-    price: 1200,
+    price: 1050,
     image:
       "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=400&q=80",
     brand: "NGK",
@@ -45,7 +45,7 @@ const products = [
   {
     id: "4",
     name: "Амортизатор передний Monroe",
-    price: 6800,
+    price: 5900,
     image:
       "https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=400&q=80",
     brand: "Monroe",
@@ -57,7 +57,7 @@ const products = [
   {
     id: "5",
     name: "Аккумулятор Bosch S5 60Ah",
-    price: 8900,
+    price: 7700,
     image:
       "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=400&q=80",
     brand: "Bosch",
@@ -69,7 +69,7 @@ const products = [
   {
     id: "6",
     name: "Воздушный фильтр Mann Premium",
-    price: 650,
+    price: 550,
     image:
       "https://mobiland.auto/upload/iblock/d7d/ayfktzbrf755cn8z8x15ix9y6jkza3z1/801001330.jpg",
     brand: "Mann",
@@ -81,7 +81,7 @@ const products = [
   {
     id: "7",
     name: "Тормозной диск Zimmermann Sport",
-    price: 5400,
+    price: 4700,
     image:
       "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=400&q=80",
     brand: "Zimmermann",
@@ -94,7 +94,7 @@ const products = [
   {
     id: "8",
     name: "Комплект ГРМ Gates PowerGrip",
-    price: 7200,
+    price: 6200,
     image:
       "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&q=80",
     brand: "Gates",

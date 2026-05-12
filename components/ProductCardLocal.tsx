@@ -163,7 +163,7 @@ export default function ProductCardLocal({ product }: ProductCardProps) {
               <span className="text-lg font-black text-primary">
                 {product.price}
               </span>
-              <span className="text-xs font-bold text-white/80">₽</span>
+              <span className="text-xs font-bold text-white/80">с</span>
             </div>
           </div>
 

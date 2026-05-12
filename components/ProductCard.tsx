@@ -205,16 +205,16 @@ export default function ProductCard({
               <span className="text-2xl font-black text-primary">
                 {price.toLocaleString()}
               </span>
-              <span className="text-sm font-bold text-white/80">₽</span>
+              <span className="text-sm font-bold text-white/80">с</span>
             </div>
             {oldPrice && (
               <div className="flex items-center gap-2 mt-1">
                 <span className="text-sm text-white/40 line-through">
-                  {oldPrice.toLocaleString()} ₽
+                  {oldPrice.toLocaleString()} с
                 </span>
                 {discount && (
                   <span className="text-xs font-bold text-green-500">
-                    Экономия {(oldPrice - price).toLocaleString()} ₽
+                    Экономия {(oldPrice - price).toLocaleString()} с
                   </span>
                 )}
               </div>

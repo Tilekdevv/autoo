@@ -144,7 +144,7 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
                           </p>
                           <div className="flex items-center justify-between">
                             <span className="text-lg font-black text-primary">
-                              {item.price.toLocaleString()} ₽
+                              {item.price.toLocaleString()} с
                             </span>
 
                             {/* Quantity Controls */}
@@ -192,7 +192,7 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
                             Итого за товар:
                           </span>
                           <span className="font-bold">
-                            {(item.price * item.quantity).toLocaleString()} ₽
+                            {(item.price * item.quantity).toLocaleString()} с
                           </span>
                         </div>
                       )}
@@ -211,7 +211,7 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
                         Товары ({cartCount}):
                       </span>
                       <span className="font-semibold">
-                        {cartTotal.toLocaleString()} ₽
+                        {cartTotal.toLocaleString()} с
                       </span>
                     </div>
                     <div className="flex items-center justify-between mb-2">
@@ -225,7 +225,7 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
                     <div className="pt-2 border-t border-white/10 flex items-center justify-between">
                       <span className="text-lg font-bold">Итого:</span>
                       <span className="text-2xl font-black bg-gradient-to-r from-primary via-yellow-400 to-primary bg-clip-text text-transparent">
-                        {cartTotal.toLocaleString()} ₽
+                        {cartTotal.toLocaleString()} с
                       </span>
                     </div>
                   </div>
